@@ -8,7 +8,7 @@ Currently working as an Application Developer at **Aecon Group** — designing c
 
 ## 🛠 Tech Stack
 
-**Languages:** Python · TypeScript · JavaScript · C# (.NET 8) · SQL · Bash
+**Languages:** Python · JavaScript · C# (.NET 8) · SQL · Bash
 
 **Backend:** FastAPI · Node.js · Express · REST APIs · Microservices
 
