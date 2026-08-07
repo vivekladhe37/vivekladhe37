@@ -1,55 +1,82 @@
 # Hi, I'm Vivek 👋
 
-Backend & Cloud Engineer based in Kitchener-Waterloo, ON. I build scalable cloud-native systems — production microservices, serverless applications, and automated infrastructure.
+**Backend & Cloud Engineer** · Kitchener-Waterloo, ON
 
-Currently working as an Application Developer at **Aecon Group** — designing cloud-hosted applications, modernizing legacy platforms, and building CI/CD pipelines.
+I build production-grade cloud-native systems — distributed microservices, serverless architectures, and automated CI/CD pipelines.
+
+Currently: **Application Developer @ Aecon Group Inc.** — building React apps on AWS microservices, modernising .NET 8 platforms, and engineering 4-stage DevOps pipelines.
+
+🔍 Open to backend, cloud, and DevOps engineering roles.
 
 ---
 
 ## 🛠 Tech Stack
 
-**Languages:** Python · JavaScript · C# (.NET 8) · SQL · Bash
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![C#](https://img.shields.io/badge/C%23_.NET_8-512BD4?style=flat&logo=dotnet&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat&logo=gnubash&logoColor=white)
 
-**Backend:** FastAPI · Node.js · Express · REST APIs · Microservices
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
+![React](https://img.shields.io/badge/React_18-61DAFB?style=flat&logo=react&logoColor=black)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat&logo=kubernetes&logoColor=white)
 
-**Cloud & Infra:** AWS (ECS Fargate · Lambda · RDS · ElastiCache · S3 · CloudFront · API Gateway · ECR · VPC) · Terraform · Docker · Kubernetes
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonwebservices&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat&logo=terraform&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
+![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-0078D7?style=flat&logo=azuredevops&logoColor=white)
+![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat&logo=jenkins&logoColor=white)
 
-**CI/CD:** GitHub Actions · Azure DevOps · Jenkins · Travis CI
-
-**Databases:** PostgreSQL · Redis · Microsoft SQL Server · Databricks
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white)
+![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=flat&logo=databricks&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat&logo=powerbi&logoColor=black)
 
 ---
 
 ## 🚀 Featured Projects
 
-### [AI Q&A Microservices Platform](https://github.com/vivekladhe37/ai-qa-microservice)
-Production-grade cloud-native system built from scratch. Two independent FastAPI microservices (Auth + QA) behind an AWS ALB, with JWT authentication, Redis caching, PostgreSQL persistence, Groq LLM integration, full Terraform IaC, and GitHub Actions CI/CD deploying to ECS Fargate.
+### [AI Q&A Microservices Platform](https://github.com/Vivekladhe37/ai-qa-microservice)
+Production-grade AI platform — two FastAPI microservices (Auth + QA) behind an AWS ALB with JWT authentication, **Groq Llama-3** LLM integration, Redis caching, isolated PostgreSQL RDS per service, full Terraform IaC, and GitHub Actions CI/CD deploying to ECS Fargate with rolling updates.
 
-`FastAPI` `Docker` `AWS ECS Fargate` `Terraform` `PostgreSQL` `Redis` `GitHub Actions` `Kubernetes`
+`FastAPI` `Groq Llama-3` `AWS ECS Fargate` `Terraform` `Docker` `Kubernetes` `PostgreSQL` `Redis` `GitHub Actions`
 
-### [Windsor Precision Works — Production Website](https://github.com/vivekladhe37/windsor-precision-works)
-Live at [precisionworks.ca](https://www.precisionworks.ca) — a fully responsive React 18 SPA built for a real CNC manufacturing client. Hosted on AWS S3 + CloudFront with a serverless contact form via API Gateway, Lambda (Python), and SNS.
+### [Windsor Precision Works](https://precisionworks.ca) — *Live Production Site*
+React 18 SPA for a real CNC manufacturing client. Hosted on AWS S3 + CloudFront (SSL via ACM) with a fully serverless contact pipeline: API Gateway → Lambda (Python) → SNS.
 
-`React 18` `AWS S3` `CloudFront` `Lambda` `API Gateway` `SNS` `Certificate Manager`
+`React 18` `AWS S3` `CloudFront` `Lambda` `API Gateway` `SNS` `ACM` `IAM`
 
 ---
 
-## 📜 Certifications
+## 📊 GitHub Stats
+
+<p align="left">
+  <img src="https://github-readme-stats.vercel.app/api?username=Vivekladhe37&show_icons=true&theme=default&hide_border=true&count_private=true" height="150"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vivekladhe37&layout=compact&theme=default&hide_border=true" height="150"/>
+</p>
+
+---
+
+## 🏆 Certifications
 
 - **AWS Certified Solutions Architect – Associate** (Active 2025–2028)
-- Docker & Kubernetes Complete Guide
+- Docker & Kubernetes: The Complete Guide (Udemy, 2026)
 
 ---
 
-## 📊 DSA Practice
+## 💡 DSA Practice
 
-Actively preparing for technical interviews — pattern-based Python solutions organized by topic: arrays, sliding window, two pointers, dynamic programming, graphs, trees, and more.
+Active LeetCode practice — 124+ problems solved, Python-first, pattern-based: arrays, sliding window, two pointers, dynamic programming, graphs, and trees.
 
-→ [DSA Repository](https://github.com/vivekladhe37/DSA)
+→ [LeetCode Profile](https://leetcode.com/u/Vivekladhe37/) · [DSA Repository](https://github.com/Vivekladhe37/DSA)
 
 ---
 
-## 📫 Let's Connect
+## 📫 Connect
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-vivekliladharladhe-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/vivekliladharladhe)
-[![Email](https://img.shields.io/badge/Email-vivekladhe37%40gmail.com-red?style=flat&logo=gmail)](mailto:vivekladhe37@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-vivekliladharladhe-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vivekliladharladhe)
+[![LeetCode](https://img.shields.io/badge/LeetCode-Vivekladhe37-FFA116?style=flat&logo=leetcode&logoColor=black)](https://leetcode.com/u/Vivekladhe37/)
+[![Email](https://img.shields.io/badge/Email-vivekladhe37@gmail.com-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:vivekladhe37@gmail.com)
