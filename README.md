@@ -48,6 +48,11 @@ React 18 SPA for a real CNC manufacturing client. Hosted on AWS S3 + CloudFront 
 
 `React 18` `AWS S3` `CloudFront` `Lambda` `API Gateway` `SNS` `ACM` `IAM`
 
+### [Fleet Dispatch Engine](https://github.com/vivekladhe37/fleet-dispatch-engine) + [Fleet Management API](https://github.com/vivekladhe37/fleet-management-api)
+Practice project pair built for interview prep: an in-memory dispatch engine with a priority mission queue, zone reservations, and **DFS-based deadlock detection**, plus a companion Django REST Framework API with JWT auth and custom permissions. 39 + 11 pytest tests.
+
+`Python` `pytest` `Django` `Django REST Framework` `JWT`
+
 ---
 
 ## 📊 GitHub Stats
