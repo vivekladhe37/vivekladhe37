@@ -1,12 +1,12 @@
 # Hi, I'm Vivek 👋
 
-**Backend & Cloud Engineer** · Kitchener-Waterloo, ON
+**Full-Stack Engineer** · Kitchener-Waterloo, ON
 
 I build production-grade cloud-native systems — distributed microservices, serverless architectures, and automated CI/CD pipelines.
 
-Currently: **Application Developer @ Aecon Group Inc.** — building React apps on AWS microservices, modernising .NET 8 platforms, and engineering 4-stage DevOps pipelines.
+Currently: **Application Developer @ Aecon Group Inc.** — built a mobile REST API solo using an AI coding agent, migrated a .NET Framework platform to .NET 8, and engineered a 4-stage Azure DevOps CI/CD pipeline for a Power Platform automation system.
 
-🔍 Open to backend, cloud, and DevOps engineering roles.
+🔍 Open to full-stack, backend, or cloud engineering roles.
 
 ---
 
@@ -20,7 +20,6 @@ Currently: **Application Developer @ Aecon Group Inc.** — building React apps 
 
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
 ![React](https://img.shields.io/badge/React_18-61DAFB?style=flat&logo=react&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat&logo=kubernetes&logoColor=white)
 
@@ -63,13 +62,13 @@ React 18 SPA for a real CNC manufacturing client. Hosted on AWS S3 + CloudFront 
 ## 🏆 Certifications
 
 - **AWS Certified Solutions Architect – Associate** (Active 2025–2028)
-- Docker & Kubernetes: The Complete Guide (Udemy, 2026)
+- **Essentials Automation Certification** (Automation Anywhere, active through 2027)
 
 ---
 
 ## 💡 DSA Practice
 
-Active LeetCode practice — 124+ problems solved, Python-first, pattern-based: arrays, sliding window, two pointers, dynamic programming, graphs, and trees.
+Active LeetCode practice — 131 problems solved (76% acceptance), Python-first, pattern-based: arrays, sliding window, two pointers, dynamic programming, graphs, and trees.
 
 → [LeetCode Profile](https://leetcode.com/u/Vivekladhe37/) · [DSA Repository](https://github.com/Vivekladhe37/DSA)
 
