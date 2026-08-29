@@ -41,7 +41,7 @@ Currently: **Application Developer @ Aecon Group Inc.** — built a mobile REST 
 ### [AI Q&A Microservices Platform](https://github.com/Vivekladhe37/ai-qa-microservice)
 Production-grade AI platform — two FastAPI microservices (Auth + QA) behind an AWS ALB with JWT authentication, **Groq Llama-3** LLM integration, Redis caching, isolated PostgreSQL RDS per service, full Terraform IaC, and GitHub Actions CI/CD deploying to ECS Fargate with rolling updates.
 
-`FastAPI` `Groq Llama-3` `AWS ECS Fargate` `Terraform` `Docker` `Kubernetes` `PostgreSQL` `Redis` `GitHub Actions`
+`FastAPI` `Groq Llama-3` `AWS ECS Fargate` `Terraform` `Docker` `PostgreSQL` `Redis` `GitHub Actions`
 
 ### [Windsor Precision Works](https://precisionworks.ca) — *Live Production Site*
 React 18 SPA for a real CNC manufacturing client. Hosted on AWS S3 + CloudFront (SSL via ACM) with a fully serverless contact pipeline: API Gateway → Lambda (Python) → SNS.
