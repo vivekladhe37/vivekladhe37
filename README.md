@@ -2,7 +2,7 @@
 
 **Full-Stack Engineer** · Kitchener-Waterloo, ON
 
-I build production-grade cloud-native systems — distributed microservices, serverless architectures, and automated CI/CD pipelines.
+I build and modernize production applications — mostly C#/.NET and Python, on AWS — plus serverless sites and automated CI/CD pipelines.
 
 Currently: **Application Developer @ Aecon Group Inc.** — built a mobile REST API solo using an AI coding agent, migrated a .NET Framework platform to .NET 8, and engineered a 4-stage Azure DevOps CI/CD pipeline for a Power Platform automation system.
 
@@ -21,7 +21,6 @@ Currently: **Application Developer @ Aecon Group Inc.** — built a mobile REST 
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
 ![React](https://img.shields.io/badge/React_18-61DAFB?style=flat&logo=react&logoColor=black)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat&logo=kubernetes&logoColor=white)
 ![Django](https://img.shields.io/badge/Django-092E20?style=flat&logo=django&logoColor=white)
 ![Django REST Framework](https://img.shields.io/badge/Django_REST_Framework-A30000?style=flat&logo=django&logoColor=white)
 ![JWT](https://img.shields.io/badge/JWT-000000?style=flat&logo=jsonwebtokens&logoColor=white)
@@ -43,7 +42,7 @@ Currently: **Application Developer @ Aecon Group Inc.** — built a mobile REST 
 ## 🚀 Featured Projects
 
 ### [AI Q&A Microservices Platform](https://github.com/Vivekladhe37/ai-qa-microservice)
-Production-grade AI platform — two FastAPI microservices (Auth + QA) behind an AWS ALB with JWT authentication, **Groq Llama-3** LLM integration, Redis caching, isolated PostgreSQL RDS per service, full Terraform IaC, and GitHub Actions CI/CD deploying to ECS Fargate with rolling updates.
+Portfolio project — two FastAPI microservices (Auth + QA) behind an AWS ALB with JWT authentication, **Groq Llama-3** LLM integration, Redis caching, isolated PostgreSQL RDS per service, full Terraform IaC, and GitHub Actions CI/CD deploying to ECS Fargate with rolling updates.
 
 `FastAPI` `Groq Llama-3` `AWS ECS Fargate` `Terraform` `Docker` `PostgreSQL` `Redis` `GitHub Actions`
 
